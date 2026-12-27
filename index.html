@@ -1,1196 +1,848 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday, My Beautiful Zawja ❤️ | From Anees Bhat</title>
-
-  <!-- Google Fonts: Cinzel Decorative, Playfair Display, Cormorant Garamond, Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Beautiful Zawja — From Anees Bhat</title>
   <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- GSAP 3.12+ & ScrollTrigger -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            obsidian: '#08060a',
-            velvet: '#120b16',
-            champagne: '#f3d5a5',
-            gold: '#d4af37',
-            rosegold: '#e8b4b8',
-            crimson: '#a81c3a',
-            blush: '#ffccd5',
-          },
-          fontFamily: {
-            cinzel: ['"Cinzel Decorative"', 'serif'],
-            playfair: ['"Playfair Display"', 'serif'],
-            cormorant: ['"Cormorant Garamond"', 'serif'],
-            jakarta: ['"Plus Jakarta Sans"', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
-    /* Global Luxury Styling */
+    :root {
+      --bg-obsidian: #09060d;
+      --bg-plum: #1b0d24;
+      --gold: #f3d08a;
+      --rose-gold: #f4a7b9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     html {
       scroll-behavior: smooth;
-      background-color: #08060a;
-      color: #fdf6e9;
-      overflow-x: hidden;
     }
 
     body {
-      background: radial-gradient(circle at 50% 0%, #1c1022 0%, #0d0811 45%, #060408 100%);
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #251030 0%, #0d0714 55%, #07040a 100%);
+      color: #f9f3f6;
       overflow-x: hidden;
       min-height: 100vh;
     }
 
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 6px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #08060a;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #d4af37, #e8b4b8, #a81c3a);
-      border-radius: 999px;
+    .font-serif-luxury {
+      font-family: 'Cormorant Garamond', Georgia, serif;
     }
 
-    /* Gold Shimmer Text */
-    .text-gold-gradient {
-      background: linear-gradient(135deg, #f9e6c1 0%, #d4af37 40%, #f3d5a5 65%, #b8860b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      filter: drop-shadow(0 2px 12px rgba(212, 175, 55, 0.25));
-    }
-
-    .text-rose-gradient {
-      background: linear-gradient(135deg, #ffdee4 0%, #e8b4b8 45%, #d4af37 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    /* Glassmorphism Card */
-    .glass-luxury {
-      background: linear-gradient(145deg, rgba(28, 18, 34, 0.65) 0%, rgba(14, 9, 18, 0.82) 100%);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(212, 175, 55, 0.28);
-      box-shadow:
-        0 25px 60px rgba(0, 0, 0, 0.65),
-        inset 0 1px 0 rgba(243, 213, 165, 0.25),
-        0 0 40px rgba(168, 28, 58, 0.12);
-    }
-
-    /* Pulsing Glow Button */
-    .btn-luxury {
-      position: relative;
-      background: linear-gradient(135deg, #b8860b 0%, #d4af37 50%, #e8b4b8 100%);
-      color: #140a18;
-      box-shadow: 0 0 25px rgba(212, 175, 55, 0.45), 0 0 50px rgba(168, 28, 58, 0.25);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-    .btn-luxury:hover {
-      transform: translateY(-2px) scale(1.03);
-      box-shadow: 0 0 35px rgba(212, 175, 55, 0.7), 0 0 70px rgba(232, 180, 184, 0.4);
-    }
-    .btn-luxury::after {
-      content: '';
-      position: absolute;
-      inset: -4px;
-      border-radius: 9999px;
-      border: 1px solid rgba(243, 213, 165, 0.6);
-      animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
-      pointer-events: none;
-    }
-
-    @keyframes pulseRing {
-      0% { transform: scale(0.95); opacity: 0.9; }
-      70% { transform: scale(1.12); opacity: 0; }
-      100% { transform: scale(1.12); opacity: 0; }
-    }
-
-    @keyframes heartbeat {
-      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 12px rgba(220, 48, 85, 0.6)); }
-      14% { transform: scale(1.14); filter: drop-shadow(0 0 24px rgba(255, 110, 140, 0.9)); }
-      28% { transform: scale(1); }
-      42% { transform: scale(1.1); filter: drop-shadow(0 0 20px rgba(255, 110, 140, 0.8)); }
-      70% { transform: scale(1); }
-    }
-    .animate-heartbeat {
-      animation: heartbeat 2s ease-in-out infinite;
-    }
-
-    /* 3D Gift Hamper Container */
-    .hamper-stage {
-      perspective: 1200px;
-      transform-style: preserve-3d;
-    }
-
-    .hamper-box {
-      position: relative;
-      width: 240px;
-      height: 190px;
-      transform-style: preserve-3d;
-      cursor: pointer;
-      transition: transform 0.4s ease;
-    }
-    @media (min-width: 640px) {
-      .hamper-box {
-        width: 290px;
-        height: 220px;
-      }
-    }
-    .hamper-box:hover:not(.opened) {
-      transform: translateY(-6px) scale(1.03);
-    }
-
-    .hamper-body {
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100%;
-      height: 78%;
-      border-radius: 14px 14px 20px 20px;
-      background: linear-gradient(145deg, #2d0b1a 0%, #5c1229 45%, #380917 100%);
-      border: 2px solid rgba(212, 175, 55, 0.65);
-      box-shadow:
-        0 25px 50px rgba(0, 0, 0, 0.8),
-        inset 0 0 30px rgba(0, 0, 0, 0.5),
-        0 0 40px rgba(212, 175, 55, 0.18);
-      overflow: hidden;
-    }
-
-    /* Vertical gold ribbon on body */
-    .hamper-body::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 38px;
-      height: 100%;
-      background: linear-gradient(90deg, #b8860b, #f3d5a5, #d4af37, #9e7005);
-      box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
-    }
-
-    /* Horizontal gold ribbon on body */
-    .hamper-body::after {
-      content: '';
-      position: absolute;
-      top: 46%;
-      left: 0;
-      width: 100%;
-      height: 26px;
-      background: linear-gradient(180deg, #b8860b, #f3d5a5, #d4af37, #9e7005);
-      box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
-    }
-
-    /* Inner glowing light inside the open box */
-    .hamper-glow {
-      position: absolute;
-      top: 12%;
-      left: 50%;
-      transform: translateX(-50%) scale(0.2);
-      width: 220px;
-      height: 220px;
-      background: radial-gradient(circle, rgba(255, 224, 150, 0.95) 0%, rgba(212, 175, 55, 0.55) 35%, rgba(168, 28, 58, 0.2) 65%, transparent 80%);
-      border-radius: 50%;
-      opacity: 0;
-      pointer-events: none;
-      filter: blur(8px);
-      z-index: 1;
-    }
-
-    .hamper-lid {
-      position: absolute;
-      top: 6%;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 108%;
-      height: 26%;
-      border-radius: 12px;
-      background: linear-gradient(145deg, #3c0e22 0%, #6e1732 50%, #440c1d 100%);
-      border: 2px solid rgba(243, 213, 165, 0.8);
-      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.65);
-      z-index: 10;
-      transform-origin: bottom center;
-    }
-
-    .hamper-lid::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 42px;
-      height: 100%;
-      background: linear-gradient(90deg, #b8860b, #f9e6c1, #d4af37, #9e7005);
-    }
-
-    .hamper-bow {
-      position: absolute;
-      top: -42px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 15;
-      pointer-events: none;
-      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.55));
-    }
-
-    /* 3D Flip Card Styling */
-    .gift-card-perspective {
-      perspective: 1000px;
-    }
-
-    .gift-card-inner {
-      position: relative;
-      width: 100%;
-      height: 245px;
-      text-align: center;
-      transition: transform 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
-      transform-style: preserve-3d;
-      cursor: pointer;
-    }
-
-    .gift-card-inner.is-flipped {
-      transform: rotateY(180deg);
-    }
-
-    .gift-card-front,
-    .gift-card-back {
-      position: absolute;
-      inset: 0;
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-      border-radius: 20px;
-      padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .gift-card-front {
-      background: linear-gradient(145deg, rgba(35, 19, 38, 0.88), rgba(16, 9, 20, 0.95));
-      border: 1px solid rgba(212, 175, 55, 0.45);
-      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 232, 190, 0.25);
-    }
-
-    .gift-card-front:hover {
-      border-color: rgba(243, 213, 165, 0.9);
-      box-shadow: 0 18px 40px rgba(212, 175, 55, 0.2), inset 0 1px 0 rgba(255, 232, 190, 0.4);
-    }
-
-    .gift-card-back {
-      background: linear-gradient(145deg, #4b0f22 0%, #240915 100%);
-      border: 1.5px solid rgba(243, 213, 165, 0.75);
-      box-shadow: 0 15px 35px rgba(168, 28, 58, 0.35), inset 0 0 25px rgba(212, 175, 55, 0.15);
-      transform: rotateY(180deg);
-    }
-
-    /* Ambient floating orbs */
-    .ambient-orb {
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(80px);
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.35;
-    }
-
-    /* Canvases */
-    #bgCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 1;
-    }
+    /* Fullscreen canvases */
+    #ambientCanvas,
     #confettiCanvas {
       position: fixed;
       inset: 0;
       width: 100%;
       height: 100%;
       pointer-events: none;
+    }
+
+    #ambientCanvas {
+      z-index: 1;
+    }
+
+    #confettiCanvas {
+      z-index: 40;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Glassmorphism card */
+    .glass-card {
+      background: linear-gradient(145deg, rgba(35, 18, 46, 0.72), rgba(14, 8, 22, 0.85));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(243, 208, 138, 0.24);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* Gold gradient text */
+    .gold-text {
+      background: linear-gradient(120deg, #fff1c9 0%, #f3d08a 42%, #f4a7b9 85%, #ffe6b8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Heartbeat glow */
+    @keyframes heartbeatGlow {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 16px rgba(244, 167, 185, 0.55));
+      }
+      14% {
+        transform: scale(1.16);
+        filter: drop-shadow(0 0 28px rgba(243, 208, 138, 0.85));
+      }
+      28% {
+        transform: scale(1);
+      }
+      42% {
+        transform: scale(1.1);
+      }
+    }
+
+    .heartbeat {
+      animation: heartbeatGlow 2.4s ease-in-out infinite;
+    }
+
+    /* 3D Gift Hamper */
+    .hamper-stage {
+      perspective: 1100px;
+    }
+
+    .gift-box {
+      position: relative;
+      width: 230px;
+      height: 175px;
+      margin: 0 auto;
+      transform-style: preserve-3d;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+
+    .gift-box:hover {
+      transform: translateY(-6px) scale(1.02);
+    }
+
+    .gift-base {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 132px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #6e1633, #3b091c 75%);
+      border: 1.5px solid rgba(243, 208, 138, 0.55);
+      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65), inset 0 0 24px rgba(243, 208, 138, 0.14);
+      overflow: hidden;
+    }
+
+    .gift-base::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 34px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #c99a3c, #fff0be, #c99a3c);
+    }
+
+    .gift-lid {
+      position: absolute;
+      top: 8px;
+      left: -8px;
+      width: calc(100% + 16px);
+      height: 52px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #8c1e43, #4a0d24 80%);
+      border: 1.5px solid rgba(243, 208, 138, 0.75);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+      z-index: 3;
+      transform-origin: center bottom;
+    }
+
+    .gift-lid::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 36px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #c99a3c, #fff0be, #c99a3c);
+    }
+
+    .gift-bow {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 46px;
+      z-index: 5;
+      filter: drop-shadow(0 6px 14px rgba(243, 208, 138, 0.45));
+    }
+
+    /* Flip cards */
+    .flip-card {
+      perspective: 1000px;
+      cursor: pointer;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      min-height: 205px;
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .flip-card.flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 22px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .flip-front {
+      background: linear-gradient(155deg, rgba(66, 20, 44, 0.85), rgba(22, 11, 31, 0.92));
+      border: 1px solid rgba(243, 208, 138, 0.35);
+    }
+
+    .flip-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(155deg, rgba(243, 208, 138, 0.18), rgba(41, 17, 46, 0.94));
+      border: 1px solid rgba(244, 167, 185, 0.55);
+    }
+
+    /* Shower particles */
+    .shower-item {
+      position: fixed;
+      top: -60px;
+      pointer-events: none;
       z-index: 50;
+      user-select: none;
+      will-change: transform, opacity;
     }
   </style>
 </head>
-<body class="relative antialiased selection:bg-gold/30 selection:text-champagne">
-
-  <!-- Ambient Background Glow Orbs -->
-  <div class="ambient-orb w-96 h-96 bg-crimson/40 -top-20 -left-20"></div>
-  <div class="ambient-orb w-[30rem] h-[30rem] bg-gold/25 top-1/3 -right-32"></div>
-  <div class="ambient-orb w-96 h-96 bg-rosegold/20 bottom-0 left-1/4"></div>
-
-  <!-- Particle Canvas (Stars, Golden Dust, Floating Rose Petals) -->
-  <canvas id="bgCanvas"></canvas>
-
-  <!-- Celebration Confetti & Heart Shower Canvas -->
+<body>
+  <!-- Ambient Rose Petals & Bokeh Canvas -->
+  <canvas id="ambientCanvas"></canvas>
+  <!-- Confetti Canvas -->
   <canvas id="confettiCanvas"></canvas>
 
-  <!-- Main Content Wrapper -->
-  <main class="relative z-10 w-full">
-
-    <!-- ==========================================
-         SECTION 1: GRAND OPENING CURTAIN / HERO
-    =========================================== -->
-    <section id="hero" class="relative min-h-screen flex flex-col items-center justify-center px-6 py-16 text-center overflow-hidden">
-      <!-- Top Subtle Badge -->
-      <div class="hero-stagger mb-6 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-velvet/70 px-5 py-2 backdrop-blur-md shadow-lg">
-        <span class="inline-block h-2 w-2 rounded-full bg-gold animate-pulse"></span>
-        <span class="text-xs sm:text-sm uppercase tracking-[0.25em] text-champagne font-medium">A Celebration of Love &amp; Blessings</span>
+  <main class="content-layer">
+    <!-- 1. HERO SECTION -->
+    <section class="min-h-screen flex flex-col items-center justify-center px-4 sm:px-8 py-20 text-center">
+      <div class="hero-stagger mb-5 inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-amber-300/30 bg-amber-300/10 text-amber-200 text-xs sm:text-sm tracking-widest uppercase">
+        <span>🌙</span>
+        <span>From Anees Bhat • With Endless Love</span>
+        <span>✨</span>
       </div>
 
-      <!-- Animated Glowing Crescent & Heart Emblem -->
-      <div class="hero-stagger relative mb-8 flex items-center justify-center">
-        <div class="absolute w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-gold/15 blur-2xl animate-pulse"></div>
-        <svg class="w-24 h-24 sm:w-32 sm:h-32 drop-shadow-[0_0_25px_rgba(212,175,55,0.55)]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="goldEmblem" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#f9e6c1"/>
-              <stop offset="50%" stop-color="#d4af37"/>
-              <stop offset="100%" stop-color="#e8b4b8"/>
-            </linearGradient>
-            <linearGradient id="heartEmblem" x1="40" y1="35" x2="90" y2="85" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#ff6b8b"/>
-              <stop offset="100%" stop-color="#a81c3a"/>
-            </linearGradient>
-          </defs>
-          <!-- Crescent Moon -->
-          <path d="M72 18C47.5 18 28 37.5 28 62C28 86.5 47.5 106 72 106C81.8 106 90.8 102.8 98 97.4C91.2 100.8 83.4 102.6 75 102.6C48.5 102.6 27 81.1 27 54.6C27 39.2 34.4 25.4 45.8 16.6C53.6 17.4 63.8 18 72 18Z" fill="url(#goldEmblem)"/>
-          <path d="M68 14C42.6 14 22 34.6 22 60C22 85.4 42.6 106 68 106C80.5 106 91.9 101 100.2 92.8C92.8 96.8 84.3 99 75.2 99C48.2 99 26.2 77 26.2 50C26.2 35.6 32.5 22.7 42.5 13.8C50.4 13.9 59.5 14 68 14Z" fill="url(#goldEmblem)" opacity="0.9"/>
-          <!-- Glowing Heart Inside Crescent -->
-          <path class="animate-heartbeat" style="transform-origin: 68px 58px;" d="M68 78C68 78 48 65.5 48 52C48 45.5 53 41 58.8 41C62.5 41 65.8 43 68 46.2C70.2 43 73.5 41 77.2 41C83 41 88 45.5 88 52C88 65.5 68 78 68 78Z" fill="url(#heartEmblem)"/>
-          <!-- Tiny Gold Sparkles -->
-          <path d="M90 26L92 31L97 33L92 35L90 40L88 35L83 33L88 31L90 26Z" fill="#f9e6c1"/>
-          <path d="M35 84L36.2 87L39.2 88.2L36.2 89.4L35 92.4L33.8 89.4L30.8 88.2L33.8 87L35 84Z" fill="#f3d5a5"/>
-        </svg>
-      </div>
+      <div class="hero-stagger heartbeat text-6xl sm:text-7xl mb-5">❤️🎂</div>
 
-      <!-- Main Hero Heading -->
-      <h1 class="hero-stagger font-cinzel text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-wide text-gold-gradient max-w-5xl">
-        Happy Birthday,<br>My Beautiful Zawja
+      <h1 class="hero-stagger font-serif-luxury text-4xl sm:text-6xl md:text-7xl font-bold gold-text leading-tight max-w-4xl">
+        Happy Birthday, My Beautiful Zawja!
       </h1>
 
-      <!-- Subtitle -->
-      <p class="hero-stagger mt-6 font-cormorant italic text-xl sm:text-2xl md:text-3xl text-rosegold/95 max-w-2xl leading-relaxed">
-        A love letter &amp; surprise from your husband, <span class="text-champagne font-semibold not-italic">Anees Bhat</span>
+      <p class="hero-stagger mt-5 max-w-2xl text-base sm:text-lg text-rose-100/85 leading-relaxed">
+        To my happiness, my peace, my strength, and the greatest blessing Allah has ever written in my life.
       </p>
 
-      <!-- Divider Line -->
-      <div class="hero-stagger my-8 flex items-center justify-center gap-4 w-full max-w-xs">
-        <div class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/70"></div>
-        <span class="text-gold text-lg">❤️</span>
-        <div class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/70"></div>
-      </div>
-
-      <!-- CTA Button -->
-      <div class="hero-stagger">
-        <button id="openSurpriseBtn" class="btn-luxury rounded-full px-8 py-4 sm:px-10 sm:py-4 text-sm sm:text-base font-semibold uppercase tracking-[0.18em] flex items-center gap-3 cursor-pointer">
-          <span>Open Your Surprise</span>
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
-          </svg>
+      <div class="hero-stagger mt-9 flex flex-wrap items-center justify-center gap-4">
+        <button id="openSurpriseBtn" type="button" class="px-8 py-4 rounded-full font-medium text-slate-950 bg-gradient-to-r from-amber-200 via-amber-300 to-rose-300 shadow-[0_0_35px_rgba(243,208,138,0.45)] hover:scale-105 active:scale-95 transition">
+          Open Your Surprise ✨
         </button>
-      </div>
-
-      <!-- Scroll Indicator -->
-      <div class="hero-stagger absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-65">
-        <span class="text-[11px] uppercase tracking-[0.3em] text-champagne">Scroll Slowly</span>
-        <div class="w-px h-8 bg-gradient-to-b from-gold to-transparent"></div>
       </div>
     </section>
 
-    <!-- Local Background Audio (Place 'lava.mp3' inside the 'audio' folder) -->
-    <audio id="bgMusic" src="./audio/lava.mp3" autoplay playsinline preload="auto">
-      <source src="./audio/lava.mp3" type="audio/mpeg">
-      <source src="audio/lava.mp3" type="audio/mp3">
-      Your browser does not support the audio element.
-    </audio>
-
-    <!-- Subtle Floating Music Control Button (Bottom Right) -->
-    <div class="fixed bottom-5 right-5 z-50 flex items-center gap-2">
-      <button id="musicToggleBtn" aria-label="Toggle Background Music"
-        class="flex items-center gap-2 rounded-full border border-gold/50 bg-velvet/85 px-4 py-2.5 text-xs uppercase tracking-[0.18em] text-champagne backdrop-blur-md shadow-[0_0_20px_rgba(212,175,55,0.3)] hover:bg-gold/20 transition cursor-pointer">
-        <span id="musicIcon" class="text-sm">🎵</span>
-        <span id="musicLabel">Play Music</span>
-      </button>
-    </div>
-
-    <!-- ==========================================
-         SECTION 2: THE LOVE LETTER (SCROLL REVEAL)
-    =========================================== -->
-    <section id="letter" class="relative py-24 sm:py-32 px-5 sm:px-8 flex flex-col items-center justify-center">
-      <!-- Section Header -->
-      <div class="text-center mb-12 reveal-header">
-        <p class="text-xs uppercase tracking-[0.35em] text-gold mb-3">From My Heart To Yours</p>
-        <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl text-gold-gradient font-bold">
-          Words For My Zawja
-        </h2>
-      </div>
-
-      <!-- Frosted Glass Love Letter Card -->
-      <article class="glass-luxury relative w-full max-w-3xl rounded-3xl p-8 sm:p-12 md:p-16 overflow-hidden">
-        <!-- Decorative Corner Gold Flourishes -->
-        <div class="absolute top-4 left-4 w-8 h-8 border-t-2 border-l-2 border-gold/50 rounded-tl-lg"></div>
-        <div class="absolute top-4 right-4 w-8 h-8 border-t-2 border-r-2 border-gold/50 rounded-tr-lg"></div>
-        <div class="absolute bottom-4 left-4 w-8 h-8 border-b-2 border-l-2 border-gold/50 rounded-bl-lg"></div>
-        <div class="absolute bottom-4 right-4 w-8 h-8 border-b-2 border-r-2 border-gold/50 rounded-br-lg"></div>
-
-        <!-- Wax Seal Accent -->
-        <div class="flex justify-center mb-8">
-          <div class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-br from-crimson to-[#600d20] border border-gold/60 shadow-[0_0_25px_rgba(168,28,58,0.6)] text-2xl">
-            🎂
-          </div>
+    <!-- 2. LOVE LETTER SECTION -->
+    <section id="letter" class="max-w-3xl mx-auto px-4 sm:px-6 py-16">
+      <div class="glass-card rounded-3xl p-7 sm:p-12">
+        <div class="text-center mb-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-amber-300/80 mb-2">A Letter From My Heart</p>
+          <h2 class="font-serif-luxury text-3xl sm:text-5xl font-semibold gold-text">My Dearest Zawja</h2>
         </div>
 
-        <!-- Letter Paragraphs (Exact user copy) -->
-        <div class="space-y-8 font-cormorant text-xl sm:text-2xl md:text-[26px] leading-relaxed text-champagne/95 text-center sm:text-left">
+        <div class="space-y-6 text-rose-50/90 text-base sm:text-lg leading-relaxed sm:leading-loose">
           <p class="letter-para">
             Happy Birthday to the most precious person in my life, my beautiful wife, my love, and my greatest blessing. ❤️ I honestly don't have enough words to express how much you mean to me. You are not just my wife; you are my happiness, my peace, my strength, and the most beautiful part of my life.
           </p>
-
           <p class="letter-para">
             I pray that Allah blesses you with endless happiness, good health, success, and everything your heart wishes for. May He always protect your smile, remove every sadness from your life, and fill your days with countless reasons to be happy.
           </p>
-
           <p class="letter-para">
             No matter what life brings, I want to stand beside you, love you, support you, and make beautiful memories together. I am truly blessed to have you in my life.
           </p>
-
-          <div class="letter-para pt-6 border-t border-gold/25 text-center">
-            <p class="font-playfair italic text-2xl sm:text-3xl text-rose-gradient font-semibold leading-snug">
-              Happy Birthday once again, Meri Zawja! ❤️ I love you more than words can ever explain. May Allah keep us together forever. Ameen! 🤲❤️
-            </p>
-            <p class="mt-5 font-cinzel text-sm sm:text-base tracking-[0.22em] text-gold">
-              — Your Husband, Anees Bhat
-            </p>
-          </div>
+          <p class="letter-para font-serif-luxury italic text-xl sm:text-2xl text-amber-200 pt-2">
+            Happy Birthday once again, Meri Zawja! ❤️ I love you more than words can ever explain. May Allah keep us together forever. Ameen! 🤲❤️
+          </p>
         </div>
-      </article>
+      </div>
     </section>
 
-    <!-- ==========================================
-         SECTION 3: INTERACTIVE 3D GIFT HAMPER
-    =========================================== -->
-    <section id="hamper-section" class="relative py-24 sm:py-32 px-5 sm:px-8 flex flex-col items-center justify-center">
-      <!-- Header -->
-      <div class="text-center mb-10 max-w-2xl">
-        <p class="text-xs uppercase tracking-[0.35em] text-rosegold mb-3">A Special Gift For You</p>
-        <h2 class="font-playfair text-3xl sm:text-4xl md:text-5xl text-gold-gradient font-bold mb-4">
-          Your Birthday Gift Hamper
-        </h2>
-        <p id="hamperPrompt" class="font-cormorant italic text-xl sm:text-2xl text-champagne/85 transition-all duration-500">
-          Tap the Gift Hamper to unwrap your blessings...
-        </p>
+    <!-- 3. INTERACTIVE 3D GIFT HAMPER SECTION -->
+    <section id="hamperSection" class="max-w-5xl mx-auto px-4 sm:px-6 py-20 text-center">
+      <p class="text-xs uppercase tracking-[0.3em] text-amber-300/80 mb-2">Royal Birthday Hamper</p>
+      <h2 class="font-serif-luxury text-3xl sm:text-5xl font-semibold gold-text mb-3">Unwrap Your Blessings</h2>
+      <p id="hamperPrompt" class="text-rose-100/80 text-sm sm:text-base mb-10">
+        Tap the Gift Hamper to unwrap your blessings...
+      </p>
+
+      <div class="hamper-stage mb-10">
+        <div id="giftHamper" class="gift-box" role="button" tabindex="0" aria-label="Open Birthday Gift Hamper">
+          <div class="gift-bow">🎀</div>
+          <div id="giftLid" class="gift-lid"></div>
+          <div class="gift-base flex items-end justify-center pb-3">
+            <span class="relative z-10 text-[11px] tracking-widest uppercase text-amber-100/90 bg-black/40 px-3 py-0.5 rounded-full">
+              Tap to Open
+            </span>
+          </div>
+        </div>
       </div>
 
-      <!-- 3D Interactive Gift Hamper Stage -->
-      <div class="hamper-stage relative my-10 flex flex-col items-center justify-center min-h-[260px]">
-        <!-- Inner Radiant Burst Glow -->
-        <div id="hamperGlow" class="hamper-glow"></div>
-
-        <!-- The Luxury Gift Box -->
-        <div id="giftHamper" class="hamper-box" role="button" aria-label="Tap to unwrap gift hamper" tabindex="0">
-          <!-- Box Lid + Golden Bow -->
-          <div id="hamperLid" class="hamper-lid">
-            <svg class="hamper-bow w-28 h-20 sm:w-32 sm:h-24" viewBox="0 0 140 90" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="bowGold" x1="0" y1="0" x2="140" y2="90" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#f9e6c1"/>
-                  <stop offset="45%" stop-color="#d4af37"/>
-                  <stop offset="100%" stop-color="#9e7005"/>
-                </linearGradient>
-              </defs>
-              <!-- Left Loop -->
-              <path d="M68 58C45 18 10 18 16 48C20 68 50 66 68 58Z" fill="url(#bowGold)" stroke="#f9e6c1" stroke-width="1.5"/>
-              <!-- Right Loop -->
-              <path d="M72 58C95 18 130 18 124 48C120 68 90 66 72 58Z" fill="url(#bowGold)" stroke="#f9e6c1" stroke-width="1.5"/>
-              <!-- Ribbon Tails -->
-              <path d="M60 60L38 86L52 84L65 64Z" fill="#b8860b"/>
-              <path d="M80 60L102 86L88 84L75 64Z" fill="#b8860b"/>
-              <!-- Center Knot -->
-              <ellipse cx="70" cy="56" rx="13" ry="11" fill="url(#bowGold)" stroke="#fff4d6" stroke-width="1.5"/>
-            </svg>
-          </div>
-
-          <!-- Box Body -->
-          <div id="hamperBody" class="hamper-body flex items-center justify-center">
-            <div class="relative z-10 px-4 py-1.5 rounded-full bg-obsidian/80 border border-gold/60 shadow-lg">
-              <span class="font-cinzel text-[11px] sm:text-xs tracking-[0.2em] text-champagne uppercase">For Zawja</span>
+      <!-- Gift Cards Grid (emerge from the hamper box via GSAP) -->
+      <div id="giftCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-left">
+        <div class="flip-card hamper-card opacity-0" onclick="toggleFlip(this)">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="text-4xl mb-2">🤲</div>
+              <div class="font-serif-luxury text-2xl text-amber-200">Endless Duas</div>
+              <p class="text-xs text-rose-200/70 mt-2">Tap to flip</p>
+            </div>
+            <div class="flip-face flip-back">
+              <p class="text-sm text-rose-50 leading-relaxed">
+                Every single day, my first prayer is for your health, peace, and radiant smile. Ameen.
+              </p>
             </div>
           </div>
         </div>
 
-        <!-- Replay Button (appears after opening) -->
-        <button id="replayBtn" class="mt-8 opacity-0 pointer-events-none inline-flex items-center gap-2 rounded-full border border-gold/50 bg-velvet/80 px-6 py-2.5 text-xs uppercase tracking-[0.2em] text-champagne hover:bg-gold/20 transition cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
-          </svg>
-          <span>Replay Unwrap</span>
+        <div class="flip-card hamper-card opacity-0" onclick="toggleFlip(this)">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="text-4xl mb-2">💍</div>
+              <div class="font-serif-luxury text-2xl text-amber-200">Promise of Forever</div>
+              <p class="text-xs text-rose-200/70 mt-2">Tap to flip</p>
+            </div>
+            <div class="flip-face flip-back">
+              <p class="text-sm text-rose-50 leading-relaxed">
+                In every season of life, my hand belongs in yours. Forever yours, Anees Bhat.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card hamper-card opacity-0" onclick="toggleFlip(this)">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="text-4xl mb-2">🌙</div>
+              <div class="font-serif-luxury text-2xl text-amber-200">Date Night Voucher</div>
+              <p class="text-xs text-rose-200/70 mt-2">Tap to flip</p>
+            </div>
+            <div class="flip-face flip-back">
+              <p class="text-sm text-rose-50 leading-relaxed">
+                Redeemable anytime for candlelight dinner, your favorite desserts, and zero chores.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card hamper-card opacity-0" onclick="toggleFlip(this)">
+          <div class="flip-card-inner">
+            <div class="flip-face flip-front">
+              <div class="text-4xl mb-2">👑</div>
+              <div class="font-serif-luxury text-2xl text-amber-200">Heart Token</div>
+              <p class="text-xs text-rose-200/70 mt-2">Tap to flip</p>
+            </div>
+            <div class="flip-face flip-back">
+              <p class="text-sm text-rose-50 leading-relaxed">
+                You are the queen of my heart, my greatest blessing, and my favorite home.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-9">
+        <button id="replayBtn" type="button" class="hidden px-6 py-2.5 rounded-full border border-amber-300/40 bg-amber-300/10 text-amber-200 text-sm hover:bg-amber-300/20 transition">
+          Replay Unwrap ↻
         </button>
       </div>
-
-      <!-- Gift Cards Grid (Flies out after hamper opens) -->
-      <div id="giftGrid" class="w-full max-w-6xl mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-
-        <!-- Card 1 -->
-        <div class="gift-card-perspective gift-item opacity-0 translate-y-12 scale-75">
-          <div class="gift-card-inner" onclick="toggleFlip(this)">
-            <div class="gift-card-front">
-              <div class="w-14 h-14 mb-4 rounded-2xl bg-gold/15 border border-gold/40 flex items-center justify-center text-3xl">✨</div>
-              <span class="text-[11px] uppercase tracking-[0.25em] text-gold mb-2">Dua &amp; Promise Card</span>
-              <h3 class="font-playfair text-2xl font-bold text-champagne">Endless Happiness &amp; Smiles</h3>
-              <p class="mt-4 text-xs text-rosegold/80 uppercase tracking-widest">Tap to read note →</p>
-            </div>
-            <div class="gift-card-back">
-              <p class="text-xs uppercase tracking-[0.25em] text-gold mb-3">My Prayer For You</p>
-              <p class="font-cormorant italic text-xl leading-relaxed text-champagne">
-                "May Allah protect that precious smile of yours forever and fill every single morning of your life with pure joy and laughter."
-              </p>
-              <span class="mt-4 text-sm text-rosegold">— Anees Bhat ❤️</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="gift-card-perspective gift-item opacity-0 translate-y-12 scale-75">
-          <div class="gift-card-inner" onclick="toggleFlip(this)">
-            <div class="gift-card-front">
-              <div class="w-14 h-14 mb-4 rounded-2xl bg-gold/15 border border-gold/40 flex items-center justify-center text-3xl">🤲</div>
-              <span class="text-[11px] uppercase tracking-[0.25em] text-gold mb-2">Dua &amp; Promise Card</span>
-              <h3 class="font-playfair text-2xl font-bold text-champagne">Health, Peace &amp; Barakah</h3>
-              <p class="mt-4 text-xs text-rosegold/80 uppercase tracking-widest">Tap to read note →</p>
-            </div>
-            <div class="gift-card-back">
-              <p class="text-xs uppercase tracking-[0.25em] text-gold mb-3">Endless Blessings</p>
-              <p class="font-cormorant italic text-xl leading-relaxed text-champagne">
-                "Ya Allah, grant my Zawja complete Shifa, deep peace of heart, abundant Barakah, and success in this world and the Akhirah. Ameen."
-              </p>
-              <span class="mt-4 text-sm text-rosegold">— Anees Bhat 🤲</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="gift-card-perspective gift-item opacity-0 translate-y-12 scale-75">
-          <div class="gift-card-inner" onclick="toggleFlip(this)">
-            <div class="gift-card-front">
-              <div class="w-14 h-14 mb-4 rounded-2xl bg-crimson/25 border border-gold/40 flex items-center justify-center text-3xl">💍</div>
-              <span class="text-[11px] uppercase tracking-[0.25em] text-gold mb-2">Personal Vow</span>
-              <h3 class="font-playfair text-2xl font-bold text-champagne">Forever By Your Side</h3>
-              <p class="mt-4 text-xs text-rosegold/80 uppercase tracking-widest">Tap to read note →</p>
-            </div>
-            <div class="gift-card-back">
-              <p class="text-xs uppercase tracking-[0.25em] text-gold mb-3">My Promise</p>
-              <p class="font-cormorant italic text-xl leading-relaxed text-champagne">
-                "In every high and every low, my hand is yours to hold. I will always stand beside you, protect you, and cherish you deeply."
-              </p>
-              <span class="mt-4 text-sm text-rosegold">— Anees Bhat 💞</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="gift-card-perspective gift-item opacity-0 translate-y-12 scale-75 sm:col-span-1 lg:col-start-1">
-          <div class="gift-card-inner" onclick="toggleFlip(this)">
-            <div class="gift-card-front">
-              <div class="w-14 h-14 mb-4 rounded-2xl bg-gold/15 border border-gold/40 flex items-center justify-center text-3xl">🌹</div>
-              <span class="text-[11px] uppercase tracking-[0.25em] text-gold mb-2">Romantic Voucher</span>
-              <h3 class="font-playfair text-2xl font-bold text-champagne">A Lifetime of Beautiful Memories</h3>
-              <p class="mt-4 text-xs text-rosegold/80 uppercase tracking-widest">Tap to read note →</p>
-            </div>
-            <div class="gift-card-back">
-              <p class="text-xs uppercase tracking-[0.25em] text-gold mb-3">Redeemable Forever</p>
-              <p class="font-cormorant italic text-xl leading-relaxed text-champagne">
-                "Late-night chai dates, peaceful drives, traveling together, and growing old hand in hand—every dream of yours is my mission."
-              </p>
-              <span class="mt-4 text-sm text-rosegold">— Anees Bhat ✨</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 5 -->
-        <div class="gift-card-perspective gift-item opacity-0 translate-y-12 scale-75 sm:col-span-2 lg:col-span-2">
-          <div class="gift-card-inner" onclick="toggleFlip(this)">
-            <div class="gift-card-front border-rosegold/60 shadow-[0_0_35px_rgba(220,48,85,0.22)]">
-              <div class="w-16 h-16 mb-4 rounded-full bg-gradient-to-br from-crimson/40 to-gold/20 border border-rosegold/60 flex items-center justify-center text-4xl animate-heartbeat">❤️</div>
-              <span class="text-[11px] uppercase tracking-[0.28em] text-rosegold mb-2">Secret Glowing Heart Card</span>
-              <h3 class="font-playfair text-2xl sm:text-3xl font-bold text-rose-gradient">All My Love &amp; Devotion</h3>
-              <p class="mt-4 text-xs text-champagne/80 uppercase tracking-widest">Tap to unlock my secret note →</p>
-            </div>
-            <div class="gift-card-back">
-              <p class="text-xs uppercase tracking-[0.28em] text-champagne mb-3">From The Depth Of My Soul</p>
-              <p class="font-cormorant italic text-xl sm:text-2xl leading-relaxed text-champagne max-w-xl">
-                "If I could choose again in a thousand lifetimes, I would still choose you—every single time. Thank you for being my home, my peace, and my Meri Zawja. I love you beyond words."
-              </p>
-              <span class="mt-4 text-sm sm:text-base text-gold font-medium">— Forever Yours, Anees Bhat ❤️</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
     </section>
 
-    <!-- ==========================================
-         SECTION 4: GRAND FINALE & SIGNATURE
-    =========================================== -->
-    <footer id="finale" class="relative py-24 sm:py-32 px-6 text-center flex flex-col items-center justify-center overflow-hidden">
-      <div class="absolute inset-0 bg-gradient-to-t from-crimson/15 via-transparent to-transparent pointer-events-none"></div>
-
-      <div class="relative z-10 max-w-2xl mx-auto">
-        <!-- Heartbeat Icon -->
-        <div class="mb-6 flex justify-center">
-          <div class="text-6xl sm:text-7xl animate-heartbeat select-none">❤️</div>
-        </div>
-
-        <p class="font-cormorant italic text-2xl sm:text-3xl text-rosegold mb-3">
-          May Allah keep us together forever...
-        </p>
-        <p class="font-cinzel text-3xl sm:text-5xl font-bold text-gold-gradient mb-6">
-          Ameen! 🤲❤️
+    <!-- 4. GRAND FINALE -->
+    <section class="max-w-3xl mx-auto px-4 sm:px-6 pt-12 pb-28 text-center">
+      <div class="glass-card rounded-3xl p-8 sm:p-12">
+        <div class="heartbeat text-5xl mb-4">💖</div>
+        <h2 class="font-serif-luxury text-3xl sm:text-5xl font-bold gold-text">
+          Forever Yours, Anees Bhat
+        </h2>
+        <p class="text-rose-100/85 mt-3 text-base sm:text-lg">
+          May Allah keep us together forever. Ameen! 🤲❤️
         </p>
 
-        <div class="my-8 h-px w-48 mx-auto bg-gradient-to-r from-transparent via-gold/70 to-transparent"></div>
-
-        <p class="text-xs sm:text-sm uppercase tracking-[0.3em] text-champagne/75 mb-2">
-          With Endless Love &amp; Prayers
-        </p>
-        <h3 class="font-playfair text-3xl sm:text-4xl text-champagne font-bold tracking-wide">
-          Forever Yours, <span class="text-gold-gradient">Anees Bhat</span>
-        </h3>
-
-        <!-- Floating Shower of Hearts & Roses Button -->
-        <div class="mt-12">
-          <button id="showerBtn" class="btn-luxury rounded-full px-8 py-4 text-sm sm:text-base font-semibold uppercase tracking-[0.18em] inline-flex items-center gap-3 cursor-pointer">
-            <span>Shower Hearts &amp; Roses</span>
-            <span class="text-lg">🌹❤️</span>
-          </button>
-        </div>
-
-        <p class="mt-14 text-xs text-champagne/40 tracking-widest uppercase">
-          Happy Birthday, My Beautiful Zawja
-        </p>
+        <button id="showerBtn" type="button" class="mt-7 px-8 py-4 rounded-full font-medium text-slate-950 bg-gradient-to-r from-rose-300 via-amber-200 to-amber-300 shadow-[0_0_30px_rgba(244,167,185,0.45)] hover:scale-105 active:scale-95 transition">
+          Send Shower of Hearts & Roses 🌹
+        </button>
       </div>
-    </footer>
-
+    </section>
   </main>
+
+  <!-- Floating Audio Control (Local: audio/lava.mp3 from 0:42 beat drop) -->
+  <div class="fixed bottom-5 right-5 z-50 flex items-center gap-2">
+    <button id="musicToggleBtn" type="button" class="px-4 py-2.5 rounded-full glass-card text-amber-200 text-xs sm:text-sm font-medium hover:scale-105 transition">
+      🎵 Play Music
+    </button>
+  </div>
+
+  <audio id="bgMusic" src="audio/lava.mp3" preload="auto" playsinline></audio>
 
   <script>
     // =========================================================================
-    // 1. WEB AUDIO API: Gentle Romantic Chime & Sparkle Sound Effect
+    // 1. AMBIENT ROSE PETALS & BOKEH CANVAS
     // =========================================================================
-    let audioCtx = null;
-    function initAudio() {
-      if (!audioCtx) {
-        const AudioContext = window.AudioContext || window.webkitAudioContext;
-        if (AudioContext) audioCtx = new AudioContext();
-      }
-      if (audioCtx && audioCtx.state === 'suspended') {
-        audioCtx.resume();
-      }
-    }
-
-    function playSparkleChime(type = 'open') {
-      try {
-        initAudio();
-        if (!audioCtx) return;
-        const now = audioCtx.currentTime;
-        const notes = type === 'unwrap'
-          ? [523.25, 659.25, 783.99, 1046.50, 1318.51] // C5, E5, G5, C6, E6
-          : [440, 554.37, 659.25, 880]; // A major shimmer
-
-        notes.forEach((freq, i) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(freq, now + i * 0.08);
-
-          gain.gain.setValueAtTime(0, now + i * 0.08);
-          gain.gain.linearRampToValueAtTime(0.08, now + i * 0.08 + 0.05);
-          gain.gain.exponentialRampToValueAtTime(0.0001, now + i * 0.08 + 1.4);
-
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(now + i * 0.08);
-          osc.stop(now + i * 0.08 + 1.5);
-        });
-      } catch (e) {
-        // Gracefully ignore audio errors if blocked
-      }
-    }
-
-    // =========================================================================
-    // 2. AMBIENT CANVAS: Starry Bokeh, Golden Dust & Floating Rose Petals
-    // =========================================================================
-    const bgCanvas = document.getElementById('bgCanvas');
-    const bgCtx = bgCanvas.getContext('2d');
-    let bgWidth, bgHeight;
-    let dustParticles = [];
-    let petals = [];
+    const ambientCanvas = document.getElementById('ambientCanvas');
+    const ambientCtx = ambientCanvas.getContext('2d');
+    let ambientItems = [];
 
     function resizeBgCanvas() {
-      bgWidth = bgCanvas.width = window.innerWidth;
-      bgHeight = bgCanvas.height = window.innerHeight;
+      ambientCanvas.width = window.innerWidth;
+      ambientCanvas.height = window.innerHeight;
     }
 
     function createAmbientEntities() {
-      dustParticles = [];
-      petals = [];
-      const dustCount = Math.min(75, Math.floor(window.innerWidth / 18));
-      for (let i = 0; i < dustCount; i++) {
-        dustParticles.push({
-          x: Math.random() * bgWidth,
-          y: Math.random() * bgHeight,
-          r: Math.random() * 2.2 + 0.6,
-          vx: (Math.random() - 0.5) * 0.3,
-          vy: -Math.random() * 0.45 - 0.1,
-          alpha: Math.random() * 0.7 + 0.2,
-          color: Math.random() > 0.4 ? '#f3d5a5' : '#e8b4b8',
-          twinkleSpeed: Math.random() * 0.02 + 0.008,
-          phase: Math.random() * Math.PI * 2
-        });
-      }
-
-      const petalCount = Math.min(18, Math.floor(window.innerWidth / 75) + 6);
-      for (let i = 0; i < petalCount; i++) {
-        petals.push({
-          x: Math.random() * bgWidth,
-          y: Math.random() * bgHeight,
-          size: Math.random() * 8 + 7,
-          vx: Math.random() * 0.8 + 0.25,
-          vy: Math.random() * 0.9 + 0.45,
-          angle: Math.random() * Math.PI * 2,
-          spin: (Math.random() - 0.5) * 0.025,
-          opacity: Math.random() * 0.4 + 0.18,
-          color: Math.random() > 0.5 ? '#c92a4c' : '#e88b9c'
-        });
-      }
+      const count = Math.min(48, Math.floor(window.innerWidth / 28));
+      ambientItems = Array.from({ length: count }, (_, i) => ({
+        x: Math.random() * ambientCanvas.width,
+        y: Math.random() * ambientCanvas.height,
+        size: i % 3 === 0 ? 3 + Math.random() * 4 : 9 + Math.random() * 9,
+        speedY: 0.4 + Math.random() * 0.9,
+        speedX: (Math.random() - 0.5) * 0.6,
+        rotation: Math.random() * Math.PI * 2,
+        rotSpeed: (Math.random() - 0.5) * 0.025,
+        isBokeh: i % 3 === 0,
+        alpha: 0.25 + Math.random() * 0.55
+      }));
     }
 
     function drawAmbient() {
-      bgCtx.clearRect(0, 0, bgWidth, bgHeight);
+      ambientCtx.clearRect(0, 0, ambientCanvas.width, ambientCanvas.height);
 
-      // Draw Golden Dust / Stars
-      dustParticles.forEach(p => {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.phase += p.twinkleSpeed;
-        const currentAlpha = p.alpha * (0.55 + 0.45 * Math.sin(p.phase));
+      for (const item of ambientItems) {
+        item.y += item.speedY;
+        item.x += item.speedX + Math.sin(item.y * 0.01) * 0.35;
+        item.rotation += item.rotSpeed;
 
-        if (p.y < -10) p.y = bgHeight + 10;
-        if (p.x < -10) p.x = bgWidth + 10;
-        if (p.x > bgWidth + 10) p.x = -10;
-
-        bgCtx.beginPath();
-        bgCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        bgCtx.fillStyle = p.color;
-        bgCtx.globalAlpha = currentAlpha;
-        bgCtx.shadowBlur = 8;
-        bgCtx.shadowColor = p.color;
-        bgCtx.fill();
-      });
-
-      // Draw Floating Soft Rose Petals
-      bgCtx.shadowBlur = 0;
-      petals.forEach(pt => {
-        pt.x += pt.vx + Math.sin(pt.angle) * 0.4;
-        pt.y += pt.vy;
-        pt.angle += pt.spin;
-
-        if (pt.y > bgHeight + 20) {
-          pt.y = -20;
-          pt.x = Math.random() * bgWidth;
+        if (item.y > ambientCanvas.height + 30) {
+          item.y = -25;
+          item.x = Math.random() * ambientCanvas.width;
         }
-        if (pt.x > bgWidth + 20) pt.x = -20;
+        if (item.x > ambientCanvas.width + 30) item.x = -25;
+        if (item.x < -30) item.x = ambientCanvas.width + 25;
 
-        bgCtx.save();
-        bgCtx.translate(pt.x, pt.y);
-        bgCtx.rotate(pt.angle);
-        bgCtx.globalAlpha = pt.opacity;
-        bgCtx.fillStyle = pt.color;
-        bgCtx.beginPath();
-        bgCtx.moveTo(0, -pt.size);
-        bgCtx.bezierCurveTo(pt.size, -pt.size, pt.size, pt.size * 0.6, 0, pt.size);
-        bgCtx.bezierCurveTo(-pt.size, pt.size * 0.6, -pt.size, -pt.size, 0, -pt.size);
-        bgCtx.fill();
-        bgCtx.restore();
-      });
+        ambientCtx.save();
+        ambientCtx.translate(item.x, item.y);
+        ambientCtx.rotate(item.rotation);
+        ambientCtx.globalAlpha = item.alpha;
 
-      bgCtx.globalAlpha = 1;
+        if (item.isBokeh) {
+          const grad = ambientCtx.createRadialGradient(0, 0, 0, 0, 0, item.size * 2);
+          grad.addColorStop(0, 'rgba(255, 232, 175, 0.95)');
+          grad.addColorStop(1, 'rgba(243, 208, 138, 0)');
+          ambientCtx.fillStyle = grad;
+          ambientCtx.beginPath();
+          ambientCtx.arc(0, 0, item.size * 2, 0, Math.PI * 2);
+          ambientCtx.fill();
+        } else {
+          ambientCtx.fillStyle = '#f497b0';
+          ambientCtx.beginPath();
+          ambientCtx.ellipse(0, 0, item.size * 0.55, item.size * 0.32, 0, 0, Math.PI * 2);
+          ambientCtx.fill();
+        }
+
+        ambientCtx.restore();
+      }
+
       requestAnimationFrame(drawAmbient);
     }
 
     // =========================================================================
-    // 3. CELEBRATION CANVAS: Golden Confetti & Shower of Hearts/Roses
+    // 2. CONFETTI BURST CANVAS
     // =========================================================================
-    const confCanvas = document.getElementById('confettiCanvas');
-    const confCtx = confCanvas.getContext('2d');
-    let confParticles = [];
+    const confettiCanvas = document.getElementById('confettiCanvas');
+    const confettiCtx = confettiCanvas.getContext('2d');
+    let confettiPieces = [];
 
     function resizeConfCanvas() {
-      confCanvas.width = window.innerWidth;
-      confCanvas.height = window.innerHeight;
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
     }
 
-    function burstGoldenConfetti(originX, originY, count = 90) {
-      const colors = ['#f9e6c1', '#d4af37', '#e8b4b8', '#ff6b8b', '#a81c3a', '#ffffff'];
-      for (let i = 0; i < count; i++) {
+    function launchConfettiBurst(originX, originY, total = 95) {
+      const colors = ['#f3d08a', '#fff1c9', '#f4a7b9', '#ff6b9d', '#e5b85c'];
+      for (let i = 0; i < total; i++) {
         const angle = Math.random() * Math.PI * 2;
-        const speed = Math.random() * 11 + 3;
-        confParticles.push({
-          type: Math.random() > 0.25 ? 'confetti' : 'heart',
+        const speed = 3 + Math.random() * 9;
+        confettiPieces.push({
           x: originX,
           y: originY,
           vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed - 6,
-          size: Math.random() * 8 + 4,
-          color: colors[Math.floor(Math.random() * colors.length)],
+          vy: Math.sin(angle) * speed - 4,
+          size: 5 + Math.random() * 6,
+          color: colors[i % colors.length],
           rotation: Math.random() * 360,
-          vRot: (Math.random() - 0.5) * 12,
-          gravity: 0.22,
-          alpha: 1,
-          decay: Math.random() * 0.008 + 0.006
-        });
-      }
-    }
-
-    function showerHeartsAndRoses() {
-      playSparkleChime('unwrap');
-      const emojis = ['❤️', '🌹', '✨', '💖', '🤲', '🌸'];
-      for (let i = 0; i < 45; i++) {
-        confParticles.push({
-          type: 'emoji',
-          emoji: emojis[Math.floor(Math.random() * emojis.length)],
-          x: Math.random() * confCanvas.width,
-          y: -30 - Math.random() * 250,
-          vx: (Math.random() - 0.5) * 2.5,
-          vy: Math.random() * 3.5 + 2.2,
-          size: Math.random() * 18 + 18,
-          rotation: (Math.random() - 0.5) * 30,
-          vRot: (Math.random() - 0.5) * 2,
-          gravity: 0.03,
-          alpha: 1,
-          decay: 0.003
+          rotSpeed: (Math.random() - 0.5) * 10,
+          life: 1,
+          decay: 0.008 + Math.random() * 0.012
         });
       }
     }
 
     function drawConfetti() {
-      confCtx.clearRect(0, 0, confCanvas.width, confCanvas.height);
+      confettiCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
 
-      for (let i = confParticles.length - 1; i >= 0; i--) {
-        const p = confParticles[i];
+      for (let i = confettiPieces.length - 1; i >= 0; i--) {
+        const p = confettiPieces[i];
         p.x += p.vx;
         p.y += p.vy;
-        p.vy += p.gravity;
-        p.rotation += p.vRot;
-        p.alpha -= p.decay;
+        p.vy += 0.18;
+        p.vx *= 0.985;
+        p.rotation += p.rotSpeed;
+        p.life -= p.decay;
 
-        if (p.alpha <= 0 || p.y > confCanvas.height + 60) {
-          confParticles.splice(i, 1);
+        if (p.life <= 0) {
+          confettiPieces.splice(i, 1);
           continue;
         }
 
-        confCtx.save();
-        confCtx.globalAlpha = Math.max(0, p.alpha);
-        confCtx.translate(p.x, p.y);
-        confCtx.rotate((p.rotation * Math.PI) / 180);
-
-        if (p.type === 'confetti') {
-          confCtx.fillStyle = p.color;
-          confCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
-        } else if (p.type === 'heart') {
-          confCtx.fillStyle = p.color;
-          confCtx.font = `${p.size * 1.8}px serif`;
-          confCtx.fillText('❤', -p.size / 2, p.size / 2);
-        } else if (p.type === 'emoji') {
-          confCtx.font = `${p.size}px serif`;
-          confCtx.fillText(p.emoji, -p.size / 2, p.size / 2);
-        }
-        confCtx.restore();
+        confettiCtx.save();
+        confettiCtx.translate(p.x, p.y);
+        confettiCtx.rotate((p.rotation * Math.PI) / 180);
+        confettiCtx.globalAlpha = Math.max(0, p.life);
+        confettiCtx.fillStyle = p.color;
+        confettiCtx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+        confettiCtx.restore();
       }
 
       requestAnimationFrame(drawConfetti);
     }
 
     // =========================================================================
-    // 4. INTERACTIVE 3D GIFT HAMPER & FLIP CARDS
+    // 3. WEB AUDIO SPARKLE CHIME
     // =========================================================================
-    let isHamperOpened = false;
+    function playSparkleChime(mode = 'open') {
+      try {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new AudioCtx();
+        const notes = mode === 'unwrap' ? [523.25, 659.25, 783.99, 1046.5] : [587.33, 880, 1174.66];
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.001, ctx.currentTime + idx * 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.07, ctx.currentTime + idx * 0.08 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + idx * 0.08 + 0.65);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(ctx.currentTime + idx * 0.08);
+          osc.stop(ctx.currentTime + idx * 0.08 + 0.7);
+        });
+      } catch (_) {
+        // Ignore audio context errors if blocked
+      }
+    }
 
-    function toggleFlip(cardInner) {
-      cardInner.classList.toggle('is-flipped');
-      playSparkleChime('open');
+    // =========================================================================
+    // 4. GIFT HAMPER, FLIP CARDS & SHOWER OF HEARTS/ROSES
+    // =========================================================================
+    let hamperOpened = false;
+
+    function toggleFlip(cardEl) {
+      cardEl.classList.toggle('flipped');
     }
 
     function openGiftHamper() {
-      if (isHamperOpened) return;
-      isHamperOpened = true;
+      if (hamperOpened) return;
+      hamperOpened = true;
 
-      const box = document.getElementById('giftHamper');
-      const lid = document.getElementById('hamperLid');
-      const glow = document.getElementById('hamperGlow');
-      box.classList.add('opened');
+      const hamper = document.getElementById('giftHamper');
+      const lid = document.getElementById('giftLid');
+      const cards = Array.from(document.querySelectorAll('.hamper-card'));
+      const replayBtn = document.getElementById('replayBtn');
+      const prompt = document.getElementById('hamperPrompt');
+
+      const rect = hamper.getBoundingClientRect();
+      const centerX = rect.left + rect.width / 2;
+      const centerY = rect.top + rect.height / 2;
 
       playSparkleChime('unwrap');
 
-      const tl = gsap.timeline();
+      if (window.gsap) {
+        const tl = gsap.timeline();
 
-      // 1. Shake box with anticipation
-      tl.to(box, {
-        rotation: -4,
-        duration: 0.08,
-        yoyo: true,
-        repeat: 5,
-        ease: 'power1.inOut'
-      })
-      .to(box, { rotation: 0, duration: 0.05 })
-      // 2. Pop the lid open & fly it away
-      .to(lid, {
-        y: -140,
-        x: 70,
-        rotation: 28,
-        rotationX: 35,
-        opacity: 0,
-        duration: 0.75,
-        ease: 'power3.out'
-      })
-      // 3. Radiant glow burst + golden confetti explosion
-      .to(glow, {
-        scale: 1.8,
-        opacity: 0.9,
-        duration: 0.55,
-        ease: 'power2.out'
-      }, '-=0.6')
-      .add(() => {
-        const rect = box.getBoundingClientRect();
-        burstGoldenConfetti(rect.left + rect.width / 2, rect.top + 30, 110);
-      }, '-=0.5')
-      .to(glow, {
-        scale: 2.3,
-        opacity: 0,
-        duration: 0.9,
-        ease: 'power2.in'
-      })
-      // 4. Fly out Gift Cards one by one FROM INSIDE the gift hamper box
-      .add(() => {
-        const cards = gsap.utils.toArray('.gift-item');
-        const boxRect = box.getBoundingClientRect();
-        const boxCenterX = boxRect.left + boxRect.width / 2;
-        const boxCenterY = boxRect.top + boxRect.height / 2;
+        // Anticipation shake
+        tl.to(hamper, {
+          x: -8,
+          duration: 0.08,
+          repeat: 5,
+          yoyo: true,
+          ease: 'power1.inOut'
+        })
+        // Pop lid off
+        .to(lid, {
+          y: -115,
+          x: 38,
+          rotation: 28,
+          opacity: 0,
+          duration: 0.55,
+          ease: 'power3.out'
+        }, '-=0.1')
+        .add(() => {
+          launchConfettiBurst(centerX, centerY, 110);
+        }, '-=0.35');
 
-        // Clear any leftover inline transforms so we can accurately measure final grid slots
-        gsap.set(cards, { clearProps: 'transform' });
-
-        cards.forEach((card, index) => {
+        // Emerge each card out of the box center and settle into grid
+        cards.forEach((card, i) => {
           const cardRect = card.getBoundingClientRect();
-          const cardCenterX = cardRect.left + cardRect.width / 2;
-          const cardCenterY = cardRect.top + cardRect.height / 2;
+          const deltaX = centerX - (cardRect.left + cardRect.width / 2);
+          const deltaY = centerY - (cardRect.top + cardRect.height / 2);
 
-          // Offset from the card's final grid position back to the center of the box
-          const deltaX = boxCenterX - cardCenterX;
-          const deltaY = boxCenterY - cardCenterY;
-          const popRotation = (index % 2 === 0 ? -1 : 1) * (10 + index * 2);
-
-          // Place card inside the box before animating it out
-          gsap.set(card, {
-            x: deltaX,
-            y: deltaY,
-            scale: 0.18,
-            rotation: popRotation,
-            opacity: 0,
-            zIndex: 30 - index
-          });
-
-          const tlCard = gsap.timeline({ delay: index * 0.14 });
-          // Step A: Smoothly burst UP out of the open box
-          tlCard.to(card, {
-            x: deltaX * 0.55,
-            y: deltaY - 125,
-            scale: 0.72,
-            rotation: popRotation * -0.45,
-            opacity: 1,
-            duration: 0.52,
-            ease: 'power3.out'
-          })
-          // Step B: Gracefully arc down & settle into its final grid slot
-          .to(card, {
-            x: 0,
-            y: 0,
-            scale: 1,
-            rotation: 0,
-            duration: 0.9,
-            ease: 'expo.out',
-            clearProps: 'zIndex'
-          });
+          gsap.fromTo(
+            card,
+            {
+              opacity: 0,
+              scale: 0.35,
+              x: deltaX,
+              y: deltaY - 40,
+              rotation: (i - 1.5) * 14
+            },
+            {
+              opacity: 1,
+              scale: 1,
+              x: 0,
+              y: 0,
+              rotation: 0,
+              duration: 0.9,
+              delay: 0.35 + i * 0.12,
+              ease: 'expo.out',
+              clearProps: 'transform'
+            }
+          );
         });
-      }, '-=1.05')
-      // 5. Update prompt & show replay button
-      .call(() => {
-        document.getElementById('hamperPrompt').innerHTML =
-          'Your blessings are unwrapped! <span class="text-gold">Tap any card to flip &amp; read my note ❤️</span>';
-        gsap.to('#replayBtn', {
-          opacity: 1,
-          pointerEvents: 'auto',
-          duration: 0.5
-        });
-      }, null, '+=1.4');
+      } else {
+        cards.forEach((c) => c.classList.remove('opacity-0'));
+      }
+
+      prompt.textContent = 'Tap any card to read your surprise note ✨';
+      replayBtn.classList.remove('hidden');
     }
 
     function replayHamper() {
-      isHamperOpened = false;
-      const box = document.getElementById('giftHamper');
-      box.classList.remove('opened');
-      document.querySelectorAll('.gift-card-inner').forEach(c => c.classList.remove('is-flipped'));
+      const lid = document.getElementById('giftLid');
+      const cards = document.querySelectorAll('.hamper-card');
+      const replayBtn = document.getElementById('replayBtn');
+      const prompt = document.getElementById('hamperPrompt');
 
-      gsap.to('#replayBtn', { opacity: 0, pointerEvents: 'none', duration: 0.3 });
+      cards.forEach((card) => {
+        card.classList.remove('flipped');
+        if (window.gsap) {
+          gsap.to(card, { opacity: 0, scale: 0.7, y: -20, duration: 0.35, ease: 'power2.in' });
+        } else {
+          card.classList.add('opacity-0');
+        }
+      });
 
-      // Smoothly pull cards back into the hamper box
-      const cards = gsap.utils.toArray('.gift-item');
-      const boxRect = box.getBoundingClientRect();
-      const boxCenterX = boxRect.left + boxRect.width / 2;
-      const boxCenterY = boxRect.top + boxRect.height / 2;
-
-      cards.forEach((card, index) => {
-        const cardRect = card.getBoundingClientRect();
-        const deltaX = boxCenterX - (cardRect.left + cardRect.width / 2);
-        const deltaY = boxCenterY - (cardRect.top + cardRect.height / 2);
-
-        gsap.to(card, {
-          x: deltaX,
-          y: deltaY,
-          scale: 0.2,
-          opacity: 0,
-          rotation: (index % 2 === 0 ? -8 : 8),
-          duration: 0.48,
-          delay: index * 0.04,
-          ease: 'power2.in'
+      if (window.gsap) {
+        gsap.to(lid, {
+          y: 0,
+          x: 0,
+          rotation: 0,
+          opacity: 1,
+          duration: 0.55,
+          delay: 0.25,
+          ease: 'back.out(1.4)'
         });
-      });
+      }
 
-      gsap.to('#hamperGlow', { scale: 0.2, opacity: 0, duration: 0.3 });
-      gsap.to('#hamperLid', {
-        y: 0,
-        x: 0,
-        rotation: 0,
-        rotationX: 0,
-        opacity: 1,
-        duration: 0.7,
-        delay: 0.35,
-        ease: 'bounce.out'
-      });
-      document.getElementById('hamperPrompt').textContent = 'Tap the Gift Hamper to unwrap your blessings...';
+      replayBtn.classList.add('hidden');
+      prompt.textContent = 'Tap the Gift Hamper to unwrap your blessings...';
+      hamperOpened = false;
+    }
+
+    function showerHeartsAndRoses() {
+      const glyphs = ['❤️', '🌹', '💖', '🥀', '✨', '💕'];
+      playSparkleChime('open');
+      launchConfettiBurst(window.innerWidth / 2, window.innerHeight * 0.65, 70);
+
+      for (let i = 0; i < 42; i++) {
+        const el = document.createElement('div');
+        el.className = 'shower-item';
+        el.textContent = glyphs[i % glyphs.length];
+        el.style.left = `${Math.random() * 100}vw`;
+        el.style.fontSize = `${22 + Math.random() * 24}px`;
+        document.body.appendChild(el);
+
+        const duration = 2.8 + Math.random() * 2.4;
+        const drift = (Math.random() - 0.5) * 220;
+
+        if (window.gsap) {
+          gsap.fromTo(
+            el,
+            { y: -60, x: 0, rotation: (Math.random() - 0.5) * 40, opacity: 1 },
+            {
+              y: window.innerHeight + 90,
+              x: drift,
+              rotation: (Math.random() - 0.5) * 220,
+              opacity: 0,
+              duration,
+              delay: Math.random() * 0.85,
+              ease: 'power1.in',
+              onComplete: () => el.remove()
+            }
+          );
+        } else {
+          setTimeout(() => el.remove(), 4000);
+        }
+      }
     }
 
     // =========================================================================
-    // 5. INITIALIZATION ON WINDOW LOAD
+    // 5. INITIALIZATION & GSAP SCROLL ANIMATIONS
     // =========================================================================
-    // 6. HIDDEN YOUTUBE IFRAME API: "Laavan" by Jasmine Sandlas (Loop from 0:42)
+    function initPageInteractions() {
+      resizeBgCanvas();
+      resizeConfCanvas();
+      createAmbientEntities();
+      drawAmbient();
+      drawConfetti();
+
+      window.addEventListener('resize', () => {
+        resizeBgCanvas();
+        resizeConfCanvas();
+        createAmbientEntities();
+      });
+
+      document.getElementById('openSurpriseBtn').addEventListener('click', () => {
+        playSparkleChime('open');
+        document.getElementById('letter').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const giftHamper = document.getElementById('giftHamper');
+      giftHamper.addEventListener('click', openGiftHamper);
+      giftHamper.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openGiftHamper();
+        }
+      });
+
+      document.getElementById('replayBtn').addEventListener('click', replayHamper);
+      document.getElementById('showerBtn').addEventListener('click', showerHeartsAndRoses);
+
+      if (window.gsap) {
+        gsap.from('.hero-stagger', {
+          y: 26,
+          opacity: 0,
+          duration: 0.95,
+          stagger: 0.14,
+          ease: 'power3.out',
+          clearProps: 'transform'
+        });
+
+        if (window.ScrollTrigger) {
+          gsap.registerPlugin(ScrollTrigger);
+          gsap.from('.letter-para', {
+            y: 22,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.18,
+            ease: 'power2.out',
+            scrollTrigger: {
+              trigger: '#letter',
+              start: 'top 80%',
+              once: true
+            }
+          });
+        }
+      }
+    }
+
     // =========================================================================
-    // 5. LOCAL AUDIO PLAYER: "audio/lava.mp3" (Loop from 0:42 Beat Drop)
+    // 6. LOCAL AUDIO PLAYER: audio/lava.mp3 (Beat drop loop from 0:42)
     // =========================================================================
-    const BEAT_DROP_SECONDS = 42; // 0:42 beat drop
     const bgMusic = document.getElementById('bgMusic');
     const musicToggleBtn = document.getElementById('musicToggleBtn');
+    const DROP_TIME = 42;
     let isPlaying = false;
-    let dropSeekDone = false;
 
-    function updateMusicUI(playing) {
-      isPlaying = playing;
-      const label = document.getElementById('musicLabel');
-      const icon = document.getElementById('musicIcon');
-      if (label && icon) {
-        label.textContent = playing ? 'Music On' : 'Play Music';
-        icon.textContent = playing ? '🔊' : '🎵';
-      }
-    }
+    function seekToDropAndPlay() {
+      const startPlay = () => {
+        try {
+          if (bgMusic.duration && bgMusic.currentTime < DROP_TIME) {
+            bgMusic.currentTime = DROP_TIME;
+          }
+        } catch (_) {}
 
-    function seekToDrop() {
-      if (bgMusic && bgMusic.readyState >= 1) {
-        if (bgMusic.duration > BEAT_DROP_SECONDS) {
-          bgMusic.currentTime = BEAT_DROP_SECONDS;
-        }
-        dropSeekDone = true;
-      }
-    }
-
-    function ensureAutoPlaySong() {
-      if (!bgMusic) return;
-      if (!dropSeekDone) {
-        seekToDrop();
-      }
-      bgMusic.volume = 0.85;
-      const playPromise = bgMusic.play();
-      if (playPromise !== undefined) {
-        playPromise.then(() => {
-          updateMusicUI(true);
+        bgMusic.play().then(() => {
+          isPlaying = true;
+          musicToggleBtn.textContent = '🔊 Music On';
         }).catch(() => {
-          // Browser blocked autoplay until first user interaction
-          updateMusicUI(false);
+          isPlaying = false;
+          musicToggleBtn.textContent = '🎵 Play Music';
         });
+      };
+
+      if (bgMusic.readyState >= 1) {
+        startPlay();
+      } else {
+        bgMusic.addEventListener('loadedmetadata', startPlay, { once: true });
       }
     }
 
-    if (bgMusic) {
-      bgMusic.addEventListener('loadedmetadata', () => {
-        if (!dropSeekDone) seekToDrop();
-      });
+    bgMusic.addEventListener('ended', () => {
+      bgMusic.currentTime = DROP_TIME;
+      bgMusic.play().catch(() => {});
+    });
 
-      bgMusic.addEventListener('play', () => updateMusicUI(true));
-      bgMusic.addEventListener('pause', () => updateMusicUI(false));
+    bgMusic.addEventListener('error', () => {
+      musicToggleBtn.textContent = 'Best Wife Ever';
+    });
 
-      // Loop seamlessly back to the 0:42 beat drop when song ends
-      bgMusic.addEventListener('ended', () => {
-        bgMusic.currentTime = bgMusic.duration > BEAT_DROP_SECONDS ? BEAT_DROP_SECONDS : 0;
-        bgMusic.play().catch(() => {});
-      });
-    }
+    musicToggleBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (bgMusic.paused) {
+        seekToDropAndPlay();
+      } else {
+        bgMusic.pause();
+        isPlaying = false;
+        musicToggleBtn.textContent = '🎵 Play Music';
+      }
+    });
 
-    // Floating Play/Pause toggle button
-    if (musicToggleBtn) {
-      musicToggleBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (!bgMusic) return;
-        if (isPlaying) {
-          bgMusic.pause();
-          updateMusicUI(false);
-        } else {
-          ensureAutoPlaySong();
-        }
-      });
-    }
-
-    // Try autoplay immediately on load and also unlock on first user interaction
     window.addEventListener('load', () => {
-      ensureAutoPlaySong();
+      initPageInteractions();
+      seekToDropAndPlay();
     });
 
     ['click', 'touchstart', 'pointerdown', 'keydown'].forEach((evt) => {
-      window.addEventListener(evt, () => {
-        if (!isPlaying && bgMusic && bgMusic.paused) {
-          ensureAutoPlaySong();
-        }
-      }, { once: true });
+      window.addEventListener(
+        evt,
+        () => {
+          if (!isPlaying && bgMusic.paused) {
+            seekToDropAndPlay();
+          }
+        },
+        { once: true, passive: true }
+      );
     });
   </script>
 </body>
